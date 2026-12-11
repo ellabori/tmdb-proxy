@@ -1,0 +1,35 @@
+# HaloTV 4.3.4 guard - Home key flashback log
+# Device: 192.168.31.41 (TCL, Android 11 / SDK 30)
+# Package: app.halotv.launcher
+# Captured: 2026-12-11 15:57 - 16:04 CST
+# Note: HomeGuardService handles Home key and brings HaloTV back when stock launcher com.tcl.cyberui appears.
+
+12-11 15:57:11.767   566   566 W ActivityManager: Unable to launch app app.halotv.launcher/10117 for service Intent { cmp=app.halotv.launcher/app.orchard.tv.guard.HomeGuardService }: process is bad
+12-11 15:57:11.769   566   566 V NotificationListeners: enabling notification listener for 0: ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}
+12-11 15:57:11.770   566   566 V NotificationListeners: binding: Intent { act=android.service.notification.NotificationListenerService cmp=app.halotv.launcher/app.orchard.tv.guard.RevivalListener (has extras) }
+12-11 15:57:11.774   566   566 W ActivityManager: Unable to launch app app.halotv.launcher/10117 for service Intent { act=android.service.notification.NotificationListenerService cmp=app.halotv.launcher/app.orchard.tv.guard.RevivalListener (has extras) }: process is bad
+12-11 15:57:11.774   566   566 W NotificationListeners: Unable to bind notification listener service: Intent { act=android.service.notification.NotificationListenerService cmp=app.halotv.launcher/app.orchard.tv.guard.RevivalListener (has extras) } in user 0
+12-11 15:57:11.849   566   655 V NotificationListeners: enabling notification listener for 0: ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}
+12-11 15:57:11.850   566   655 V NotificationListeners: binding: Intent { act=android.service.notification.NotificationListenerService cmp=app.halotv.launcher/app.orchard.tv.guard.RevivalListener (has extras) }
+12-11 15:57:11.853   566   655 W ActivityManager: Unable to launch app app.halotv.launcher/10117 for service Intent { act=android.service.notification.NotificationListenerService cmp=app.halotv.launcher/app.orchard.tv.guard.RevivalListener (has extras) }: process is bad
+12-11 15:57:11.853   566   655 W NotificationListeners: Unable to bind notification listener service: Intent { act=android.service.notification.NotificationListenerService cmp=app.halotv.launcher/app.orchard.tv.guard.RevivalListener (has extras) } in user 0
+12-11 15:57:12.337   566   566 W NotificationListeners: 0 notification listener binding died: ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}
+12-11 15:57:12.338   566   566 V NotificationListeners: onNullBinding() called with: name = [ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}]
+12-11 15:57:12.339   566   566 W NotificationListeners: 0 notification listener binding died: ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}
+12-11 15:57:12.339   566   566 V NotificationListeners: notification listener not rebinding in user 0 as a previous rebind attempt was made: ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}
+12-11 15:57:12.339   566   566 V NotificationListeners: onNullBinding() called with: name = [ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}]
+12-11 15:57:12.714   566   566 W ActivityManager: Unable to launch app app.halotv.launcher/10117 for service Intent { cmp=app.halotv.launcher/app.orchard.tv.guard.HomeGuardService }: process is bad
+12-11 15:57:17.833   566   566 V NotificationListeners: enabling notification listener for 0: ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}
+12-11 15:57:17.834   566   566 V NotificationListeners: binding: Intent { act=android.service.notification.NotificationListenerService cmp=app.halotv.launcher/app.orchard.tv.guard.RevivalListener (has extras) }
+12-11 15:57:18.879   566   566 V NotificationListeners: 0 notification listener service connected: ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}
+12-11 15:57:20.302   566  2699 V NotificationListeners: enabling notification listener for 0: ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener}
+12-11 15:57:20.302   566  2699 V NotificationListeners: Not registering ComponentInfo{app.halotv.launcher/app.orchard.tv.guard.RevivalListener} is already bound
+12-11 16:01:39.294  2073  2073 I AerialGuard: stock home com.tcl.cyberui came to the front; bringing Aerial back
+12-11 16:01:39.294  2073  2073 I AerialDiag: guard: stock home com.tcl.cyberui/com.tcl.cyberui.MainActivity in front, not opened on purpose; bringing Aerial back
+12-11 16:02:08.159  2073  2073 I AerialGuard: stock home com.tcl.cyberui came to the front; bringing Aerial back
+12-11 16:02:08.159  2073  2073 I AerialDiag: guard: stock home com.tcl.cyberui/com.tcl.cyberui.MainActivity in front, not opened on purpose; bringing Aerial back
+12-11 16:02:09.302  2073  2073 I AerialGuard: Home pressed with com.tcl.cyberui in front; bringing Aerial back
+12-11 16:02:10.416  2073  2073 I AerialGuard: Home pressed with com.tcl.cyberui in front; bringing Aerial back
+12-11 16:04:17.290  2073  2073 I AerialGuard: stock home com.tcl.cyberui came to the front; bringing Aerial back
+12-11 16:04:17.290  2073  2073 I AerialDiag: guard: stock home com.tcl.cyberui/com.tcl.cyberui.MainActivity in front, not opened on purpose; bringing Aerial back
+12-11 16:04:18.549  2073  2073 I AerialDiag: guard: Home pressed; usage stats confirmed stock Home com.tcl.cyberui/com.tcl.cyberui.MainActivity
